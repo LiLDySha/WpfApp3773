@@ -1,0 +1,22 @@
+﻿<Window x:Class="WpfApp3773.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp3773"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" MinHeight="91.96"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+
+        <Button Content="Запустить гонку данных" Click="StartRaceCondition_Click" Padding="5" Margin="562,19,10,19"/>
+        <Button Content="Запустить безопасное добавление" Click="StartSafeAdd_Click" Padding="5" Margin="10,54,548,13"/>
+        <Button Content="Проверить монитор с таймаутом" Click="CheckMonitorTimeout_Click" Padding="5" Margin="271,19,253,19"/>
+        <Button Content="Запустить Производитель-Потребитель" Click="StartProducerConsumer_Click" Padding="5" Margin="10,10,548,55"/>
+        <TextBox Grid.Row="2" x:Name="OutputTextBox" IsReadOnly="True" Margin="10,37,10,10" VerticalScrollBarVisibility="Auto"/>
+    </Grid>
+</Window>
